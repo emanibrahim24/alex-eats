@@ -1,6 +1,6 @@
 
 # ALEX-EATS
-
+## Home
 ## Menu
 Explore our delicious menu and discover your favorite meals
 
